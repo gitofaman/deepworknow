@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Deep Work",
+    "slug": "dws-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "dws",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aman.dws",
+      "infoPlist": {
+        "UIBackgroundModes": []
+      }
+    },
+    "android": {
+      "package": "com.aman.dws",
+      "adaptiveIcon": {
+        "backgroundColor": "#37353F"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#D1DAD9"
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
